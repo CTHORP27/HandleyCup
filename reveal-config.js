@@ -60,7 +60,6 @@ const PLAYER_REVEAL_DATES = {
   'bradley-truelove': '2027-01-30T12:00:00', // #16 Bradley Truelove
   'oli-gubbins': '2027-01-30T12:00:00', // #18 Oli Gubbins
   'oliver-wilson': '2027-01-30T12:00:00', // #22 Oliver Wilson
-  'finley-sanderson': '2027-01-30T12:00:00', // #23 Finley Sanderson
   'dan-rushton': '2027-01-30T12:00:00', // #25 Dan Rushton
   'joe-evans': '2027-01-30T12:00:00', // #27 Joe Evans
   'zach-hodgson': '2027-01-30T12:00:00', // #28 Zach Hodgson
