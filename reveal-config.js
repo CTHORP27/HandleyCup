@@ -53,7 +53,6 @@ const PLAYER_REVEAL_DATES = {
   'alex-wright': '2027-01-30T12:00:00', // #8 Alex Wright
   'dom-tofts': '2027-01-30T12:00:00', // #11 Dom Tofts
   'will-sturla': '2027-01-30T12:00:00', // #12 Will Sturla
-  'oli-bartlett': '2027-01-30T12:00:00', // #13 Oli Bartlett
   'dan-harrison': '2027-01-30T12:00:00', // #14 Dan Harrison
   'nathan-hemmingway': '2027-01-30T12:00:00', // #15 Nathan Hemmingway
   'oli-gubbins': '2027-01-30T12:00:00', // #18 Oli Gubbins
