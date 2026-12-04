@@ -105,7 +105,8 @@
         <li>Runner-Up: 50</li>
         <li>Semi-Final: 25</li>
         <li>Quarter-Final: 15</li>
-        <li>Anything else: 10</li>
+        <li>Any other round: 10</li>
+        <li>Walkover or withdrawal: 0</li>
       </ul>
       <strong>Parson's Plate</strong>
       <ul style="margin:6px 0 12px; padding-left:20px;">
@@ -159,8 +160,8 @@
     const timelineById = {};
     PLAYERS.forEach(p => { natById[p.id] = p.nationality; timelineById[p.id] = p.timeline; });
 
-    const CUP_POINTS = { 'Winner': 100, 'Runner-Up': 50, 'Semi-Final': 25, 'Quarter-Final': 15 };
-    const PLATE_POINTS = { 'Winner': 25, 'Runner-Up': 15, 'Semi-Final': 10 };
+    const CUP_POINTS = { 'Winner': 100, 'Runner-Up': 50, 'Semi-Final': 25, 'Quarter-Final': 15, 'Walkover': 0, 'Withdrew': 0 };
+    const PLATE_POINTS = { 'Winner': 25, 'Runner-Up': 15, 'Semi-Final': 10, 'Walkover': 0, 'Withdrew': 0 };
     function roundPoints(competition, result) {
       const table = competition === 'Handley Cup' ? CUP_POINTS : PLATE_POINTS;
       return table[result] !== undefined ? table[result] : (competition === 'Handley Cup' ? 10 : 5);
