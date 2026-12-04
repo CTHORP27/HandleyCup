@@ -98,15 +98,26 @@
   <section class="page-section" style="padding-top:24px; text-align:center;">
     <button class="shuffle-btn" id="methodToggle" type="button" style="margin-bottom:20px;">ℹ️ How are these calculated?</button>
     <div id="methodBox" class="fact-card pending" style="display:none; font-size:14px; text-align:left;">
-      Points are awarded for how far a player gets each season and added up across their career — not a literal
-      win/loss record, since we don't have full match-by-match data yet (group stages, every knockout round).
-      There's also a flat bonus just for entering a given year, on top of the round points.
-      <br><br>
-      <strong>Handley Cup:</strong> Winner=100 · Runner-Up=50 · Semi-Final=25 · Quarter-Final=15 · Last 32/Last 24=10 · Other=5
-      <br>
-      <strong>Parson's Plate:</strong> Winner=25 · Runner-Up=15 · Semi-Final=10 · Other=5
-      <br>
-      <strong>Appearance bonus:</strong> +10 per player, per year entered
+      <p style="margin:0 0 10px;">Each player's score is a career total: points for how far they got in the Cup or Plate each season, plus a bonus for every year they entered. Group stage results aren't scored. Tap a player to see their full breakdown.</p>
+      <strong>Handley Cup</strong>
+      <ul style="margin:6px 0 12px; padding-left:20px;">
+        <li>Winner: 100</li>
+        <li>Runner-Up: 50</li>
+        <li>Semi-Final: 25</li>
+        <li>Quarter-Final: 15</li>
+        <li>Anything else: 10</li>
+      </ul>
+      <strong>Parson's Plate</strong>
+      <ul style="margin:6px 0 12px; padding-left:20px;">
+        <li>Winner: 25</li>
+        <li>Runner-Up: 15</li>
+        <li>Semi-Final: 10</li>
+        <li>Any other round: 5</li>
+      </ul>
+      <strong>Appearance bonus</strong>
+      <ul style="margin:6px 0 0; padding-left:20px;">
+        <li>+10 for every year entered</li>
+      </ul>
     </div>
   </section>
 
@@ -148,11 +159,11 @@
     const timelineById = {};
     PLAYERS.forEach(p => { natById[p.id] = p.nationality; timelineById[p.id] = p.timeline; });
 
-    const CUP_POINTS = { 'Winner': 100, 'Runner-Up': 50, 'Semi-Final': 25, 'Quarter-Final': 15, 'Last 32': 10, 'Last 24': 10 };
+    const CUP_POINTS = { 'Winner': 100, 'Runner-Up': 50, 'Semi-Final': 25, 'Quarter-Final': 15 };
     const PLATE_POINTS = { 'Winner': 25, 'Runner-Up': 15, 'Semi-Final': 10 };
     function roundPoints(competition, result) {
       const table = competition === 'Handley Cup' ? CUP_POINTS : PLATE_POINTS;
-      return table[result] !== undefined ? table[result] : 5;
+      return table[result] !== undefined ? table[result] : (competition === 'Handley Cup' ? 10 : 5);
     }
 
     function breakdownHtml(id) {
