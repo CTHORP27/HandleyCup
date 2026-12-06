@@ -82,5 +82,4 @@ const PLAYER_REVEAL_DATES = {
   'callum-read': '2027-01-30T12:00:00', // #73 Callum Read
   'neiran-donnelley': '2027-01-30T12:00:00', // #74 Neiran Donnelley
   'jack-briggs': '2027-01-30T12:00:00', // #75 Jack Briggs
-  'huxley-largan': '2027-01-30T12:00:00', // #76 Huxley Largan
 };
