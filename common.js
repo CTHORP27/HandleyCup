@@ -199,6 +199,26 @@ function crownRain() {
   });
 })();
 
+// 3c. Type "ACHIEVEMENTS" anywhere on the site -> the secret Achievements Wall
+(function achievementsTrigger() {
+  let buf = '';
+  document.addEventListener('keydown', (e) => {
+    if (e.key.length !== 1) return;
+    buf = (buf + e.key).slice(-12).toLowerCase();
+    if (buf === 'achievements') window.location.href = 'achievements.html';
+  });
+})();
+
+// 3d. Type "GUESSTHESCORE" anywhere on the site -> the secret Guess the Score game
+(function guessTrigger() {
+  let buf = '';
+  document.addEventListener('keydown', (e) => {
+    if (e.key.length !== 1) return;
+    buf = (buf + e.key).slice(-13).toLowerCase();
+    if (buf === 'guessthescore') window.location.href = 'guess-the-score.html';
+  });
+})();
+
 // 4. Click any champion's crown → little burst right where you clicked
 document.addEventListener('click', (e) => {
   const crown = e.target.closest('.avatar-crown');

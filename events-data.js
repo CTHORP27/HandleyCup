@@ -24,7 +24,7 @@ const EVENTS = {
           "loserId": "curtis-thorpe",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dale Dennett 3-1 Curtis Thorpe"
         },
         {
@@ -39,7 +39,7 @@ const EVENTS = {
           "loserId": "callum-read",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dan Harrison 3-2 Callum Read"
         },
         {
@@ -69,7 +69,7 @@ const EVENTS = {
           "loserId": "joe-harrington",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Deck Ingber 3-1 Joe Harrington"
         },
         {
@@ -99,7 +99,7 @@ const EVENTS = {
           "loserId": "jamie-flint",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oli Bartlett 3-2 Jamie Flint"
         },
         {
@@ -114,7 +114,7 @@ const EVENTS = {
           "loserId": "luke-hider",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Todd Haynes 3-1 Luke Hider"
         },
         {
@@ -146,7 +146,7 @@ const EVENTS = {
           "loserId": "dan-harrison",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dale Dennett 4-1 Dan Harrison"
         },
         {
@@ -161,7 +161,7 @@ const EVENTS = {
           "loserId": "deck-ingber",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Kieran Fitzgibbon 4-1 Deck Ingber"
         },
         {
@@ -176,7 +176,7 @@ const EVENTS = {
           "loserId": "oli-bartlett",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Will Sturla 4-2 Oli Bartlett"
         },
         {
@@ -208,7 +208,7 @@ const EVENTS = {
           "loserId": "kieran-fitzgibbon",
           "winnerLegs": 5,
           "loserLegs": 3,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dale Dennett 5-3 Kieran Fitzgibbon"
         },
         {
@@ -223,7 +223,7 @@ const EVENTS = {
           "loserId": "charlie-marshall",
           "winnerLegs": 5,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Will Sturla 5-1 Charlie Marshall"
         }
       ],
@@ -240,7 +240,7 @@ const EVENTS = {
           "loserId": "dale-dennett",
           "winnerLegs": 6,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Will Sturla 6-1 Dale Dennett"
         }
       ]
@@ -757,7 +757,7 @@ const EVENTS = {
           "loserId": "henry-wheeler",
           "winnerLegs": 2,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Alex Wright 2-1 Henry Wheeler"
         }
       ],
@@ -774,7 +774,7 @@ const EVENTS = {
           "loserId": "alex-wright",
           "winnerLegs": 2,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Laura Bugge 2-1 Alex Wright"
         },
         {
@@ -789,7 +789,7 @@ const EVENTS = {
           "loserId": "dan-harrison",
           "winnerLegs": 2,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Nathan Hemmingway 2-1 Dan Harrison"
         }
       ],
@@ -1269,7 +1269,7 @@ const EVENTS = {
           "loserId": "deck-ingber",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oli Bartlett 4-1 Deck Ingber"
         }
       ],
@@ -1286,7 +1286,7 @@ const EVENTS = {
           "loserId": "oli-bartlett",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dale Dennett 4-1 Oli Bartlett"
         },
         {
@@ -1316,7 +1316,7 @@ const EVENTS = {
           "loserId": "curtis-thorpe",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Charlie Marshall 4-2 Curtis Thorpe"
         },
         {
@@ -1331,7 +1331,7 @@ const EVENTS = {
           "loserId": "jamie-flint",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Todd Haynes 4-2 Jamie Flint"
         }
       ],
@@ -1363,7 +1363,7 @@ const EVENTS = {
           "loserId": "todd-haynes",
           "winnerLegs": 5,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Charlie Marshall 5-1 Todd Haynes"
         }
       ],
@@ -1399,7 +1399,7 @@ const EVENTS = {
           "loserId": "dan-harrison",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Jamesey Ennis 3-2 Dan Harrison"
         },
         {
@@ -1444,7 +1444,7 @@ const EVENTS = {
           "loserId": "dan-rushton",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oli Gubbins 3-2 Dan Rushton"
         }
       ],
@@ -1461,7 +1461,7 @@ const EVENTS = {
           "loserId": "jamesey-ennis",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Cam Thorpe 4-2 Jamesey Ennis"
         },
         {
@@ -1476,7 +1476,7 @@ const EVENTS = {
           "loserId": "nathan-hemmingway",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oli Gubbins 4-2 Nathan Hemmingway"
         }
       ],
@@ -1493,7 +1493,7 @@ const EVENTS = {
           "loserId": "oli-gubbins",
           "winnerLegs": 5,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Cam Thorpe 5-1 Oli Gubbins"
         }
       ]
@@ -1780,7 +1780,7 @@ const EVENTS = {
           "loserId": "curtis-thorpe",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Bart Timmer 3-1 Curtis Thorpe"
         },
         {
@@ -1795,7 +1795,7 @@ const EVENTS = {
           "loserId": "todd-haynes",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Deck Ingber 3-1 Todd Haynes"
         }
       ],
@@ -1844,7 +1844,7 @@ const EVENTS = {
           "loserId": "bart-timmer",
           "winnerLegs": 5,
           "loserLegs": 3,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Charlie Marshall 5-3 Bart Timmer"
         }
       ]
@@ -3584,7 +3584,7 @@ const EVENTS = {
           "loserId": "fillip-brom",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Morgan Shillito 4-1 Fillip Brom"
         },
         {
@@ -3629,7 +3629,7 @@ const EVENTS = {
           "loserId": "zach-hodgson",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Dale Dennett 4-2 Zach Hodgson"
         },
         {
@@ -3644,7 +3644,7 @@ const EVENTS = {
           "loserId": "will-ellis",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Connor Bowler 4-1 Will Ellis"
         },
         {
@@ -3674,7 +3674,7 @@ const EVENTS = {
           "loserId": "curtis-thorpe",
           "winnerLegs": 4,
           "loserLegs": 3,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Eddie Castaldo 4-3 Curtis Thorpe"
         },
         {
@@ -3706,7 +3706,7 @@ const EVENTS = {
           "loserId": "morgan-shillito",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Charlie Marshall 4-1 Morgan Shillito"
         },
         {
@@ -3721,7 +3721,7 @@ const EVENTS = {
           "loserId": "dale-dennett",
           "winnerLegs": 4,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Jamie Flint 4-2 Dale Dennett"
         },
         {
@@ -3736,7 +3736,7 @@ const EVENTS = {
           "loserId": "connor-bowler",
           "winnerLegs": 4,
           "loserLegs": 3,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oliver Burgess 4-3 Connor Bowler"
         },
         {
@@ -3751,7 +3751,7 @@ const EVENTS = {
           "loserId": "eddie-castaldo",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Bradley Truelove 4-1 Eddie Castaldo"
         }
       ],
@@ -3768,7 +3768,7 @@ const EVENTS = {
           "loserId": "jamie-flint",
           "winnerLegs": 5,
           "loserLegs": 4,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Charlie Marshall 5-4 Jamie Flint"
         },
         {
@@ -3783,7 +3783,7 @@ const EVENTS = {
           "loserId": "bradley-truelove",
           "winnerLegs": 5,
           "loserLegs": 3,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Oliver Burgess 5-3 Bradley Truelove"
         }
       ],
@@ -3834,7 +3834,7 @@ const EVENTS = {
           "loserId": "kelham-elliot",
           "winnerLegs": 3,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Nathan Stewart 3-1 Kelham Elliot"
         },
         {
@@ -3849,7 +3849,7 @@ const EVENTS = {
           "loserId": "jack-briggs",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Finley Sanderson 3-2 Jack Briggs"
         },
         {
@@ -3881,7 +3881,7 @@ const EVENTS = {
           "loserId": "nathan-stewart",
           "winnerLegs": 4,
           "loserLegs": 1,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Todd Haynes 4-1 Nathan Stewart"
         },
         {
@@ -3913,7 +3913,7 @@ const EVENTS = {
           "loserId": "finley-sanderson",
           "winnerLegs": 5,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Todd Haynes 5-2 Finley Sanderson"
         }
       ]
@@ -5469,7 +5469,7 @@ const EVENTS = {
           "loserId": "oliver-wilson",
           "winnerLegs": 3,
           "loserLegs": 2,
-          "scoreReconstructed": true,
+          "scoreReconstructed": false,
           "scoreDisplay": "Hugo Nilsson 3-2 Oliver Wilson"
         }
       ]
