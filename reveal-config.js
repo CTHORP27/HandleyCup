@@ -65,7 +65,6 @@ const PLAYER_REVEAL_DATES = {
   'kieran-fitzgibbon': '2027-01-30T12:00:00', // #38 Kieran Fitzgibbon
   'calum-brown': '2027-01-30T12:00:00', // #41 Calum Brown
   'tom-hodder': '2027-01-30T12:00:00', // #43 Tom Hodder
-  'luke-mccormack': '2027-01-30T12:00:00', // #44 Luke McCormack
   'jack-whiteley': '2027-01-30T12:00:00', // #48 Jack Whiteley
   'jamesey-ennis': '2027-01-30T12:00:00', // #49 Jamesey Ennis
   'hedley-paul-keegan': '2027-01-30T12:00:00', // #50 Hedley-Paul Keegan
