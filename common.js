@@ -142,7 +142,10 @@ console.log('%cLooking for something? Charlie Marshall\'s unbeaten streak isn\'t
   });
 })();
 
+let _lastCrownRain = 0;
 function crownRain() {
+  if (Date.now() - _lastCrownRain < 3000) return;
+  _lastCrownRain = Date.now();
   const container = document.createElement('div');
   container.style.cssText = 'position:fixed; inset:0; pointer-events:none; z-index:9999; overflow:hidden;';
   document.body.appendChild(container);
@@ -216,6 +219,26 @@ function crownRain() {
     if (e.key.length !== 1) return;
     buf = (buf + e.key).slice(-13).toLowerCase();
     if (buf === 'guessthescore') window.location.href = 'guess-the-score.html';
+  });
+})();
+
+// 3e. Secret words typed into ANY text box (search boxes included). Phone keyboards
+// often don't report individual keys, so the keydown triggers above can miss them;
+// this watches what actually lands in the box instead.
+(function secretWordsInInputs() {
+  const words = {
+    marshall: () => crownRain(),
+    halloffame: () => { window.location.href = 'hall-of-fame.html'; },
+    achievements: () => { window.location.href = 'achievements.html'; },
+    guessthescore: () => { window.location.href = 'guess-the-score.html'; }
+  };
+  document.addEventListener('input', (e) => {
+    const t = e.target;
+    if (!t || typeof t.value !== 'string') return;
+    const typed = t.value.toLowerCase().replace(/[^a-z]/g, '');
+    Object.keys(words).forEach((w) => {
+      if (typed.endsWith(w)) words[w]();
+    });
   });
 })();
 
