@@ -55,7 +55,7 @@
         <option value="rank">Power Rankings order</option>
         <option value="az">A to Z</option>
       </select>
-      <input type="text" id="achSearch" placeholder="Search players…" autocomplete="off" class="ach-search">
+      <input type="text" id="achSearch" placeholder="Search by name, nickname or country…" autocomplete="off" class="ach-search">
       <span id="achCount" class="badge-count"></span>
     </div>
     <div id="achList" class="roh-list"></div>
@@ -85,14 +85,16 @@
     (function () {
       const rankById = {};
       POWER_RANKINGS.forEach(r => { rankById[r.id] = r.rank; });
-      const rows = PLAYERS.filter(p => !p.placeholder).map(p => ({ p, tags: tagsFor(p) }));
+      const safeTags = p => { try { return typeof tagsFor === 'function' ? tagsFor(p) : []; } catch (e) { return []; } };
+      const norm = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const rows = PLAYERS.filter(p => !p.placeholder).map(p => ({ p, tags: safeTags(p), hay: norm(p.name + ' ' + (p.nickname || '') + ' ' + (p.nationality || '')) }));
       const list = document.getElementById('achList');
       const sortSel = document.getElementById('achSort');
       const search = document.getElementById('achSearch');
       function render() {
-        const q = search.value.trim().toLowerCase();
+        const q = norm(search.value.trim());
         const mode = sortSel.value;
-        const shown = rows.filter(r => r.p.name.toLowerCase().includes(q)).sort((a, b) => {
+        const shown = rows.filter(r => r.hay.includes(q)).sort((a, b) => {
           if (mode === 'az') return a.p.name.localeCompare(b.p.name);
           if (mode === 'rank') return (rankById[a.p.id] || 999) - (rankById[b.p.id] || 999);
           return b.tags.length - a.tags.length || (rankById[a.p.id] || 999) - (rankById[b.p.id] || 999);
@@ -109,7 +111,7 @@
                 ${p.nickname ? `<div class="roh-sub">&ldquo;${p.nickname}&rdquo;</div>` : ''}
               </div>
             </div>
-            <div class="roh-sfs ach-tags">${r.tags.length ? r.tags.map(t => tagChipHtml(t)).join('') : '<span class="steel-dim">No badges yet</span>'}</div>
+            <div class="roh-sfs ach-tags">${r.tags.length ? r.tags.map(t => (typeof tagChipHtml === 'function' ? tagChipHtml(t) : '')).join('') : '<span class="steel-dim">No badges yet</span>'}</div>
           </div>`;
         }).join('');
       }
