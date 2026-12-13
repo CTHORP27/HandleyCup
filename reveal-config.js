@@ -32,7 +32,6 @@ const REVEAL_DATES = {
   'entry-list.html': '2027-01-30T12:00:00',
   'nickname-wall.html': '2027-01-30T12:00:00',
   'head-to-head.html': '2027-01-30T12:00:00',
-  'next-event.html': '2027-01-30T12:00:00',
 };
 
 /* ---- PLAYER PROFILES ----
