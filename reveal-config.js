@@ -57,7 +57,6 @@ const PLAYER_REVEAL_DATES = {
   'zach-hodgson': '2027-01-30T12:00:00', // #28 Zach Hodgson
   'kelham-elliot': '2027-01-30T12:00:00', // #33 Kelham Elliot
   'joe-ellett': '2027-01-30T12:00:00', // #34 Joe Ellett
-  'will-north': '2027-01-30T12:00:00', // #35 Will North
   'ben-pellington': '2027-01-30T12:00:00', // #37 Ben Pellingto
   'calum-brown': '2027-01-30T12:00:00', // #41 Calum Brown
   'tom-hodder': '2027-01-30T12:00:00', // #43 Tom Hodder
