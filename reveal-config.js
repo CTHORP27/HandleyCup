@@ -68,7 +68,6 @@ const PLAYER_REVEAL_DATES = {
   'lewis-ruston': '2027-01-30T12:00:00', // #65 Lewis Rushton
   'alex-mccowen': '2027-01-30T12:00:00', // #66 Alex McCowen
   'sam-taylor': '2027-01-30T12:00:00', // #67 Sam Taylor
-  'luke-hider': '2027-01-30T12:00:00', // #69 Luke Hider
   'callum-read': '2027-01-30T12:00:00', // #73 Callum Read
   'neiran-donnelley': '2027-01-30T12:00:00', // #74 Neiran Donnelley
   'jack-briggs': '2027-01-30T12:00:00', // #75 Jack Briggs
