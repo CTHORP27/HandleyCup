@@ -64,7 +64,6 @@ const PLAYER_REVEAL_DATES = {
   'will-burgess': '2027-01-30T12:00:00', // #60 Will Burgess
   'chris-ward': '2027-01-30T12:00:00', // #63 Chris ward
   'lewis-ruston': '2027-01-30T12:00:00', // #65 Lewis Rushton
-  'alex-mccowen': '2027-01-30T12:00:00', // #66 Alex McCowen
   'sam-taylor': '2027-01-30T12:00:00', // #67 Sam Taylor
   'callum-read': '2027-01-30T12:00:00', // #73 Callum Read
 };
