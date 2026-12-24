@@ -59,7 +59,6 @@ const PLAYER_REVEAL_DATES = {
   'calum-brown': '2027-01-30T12:00:00', // #41 Calum Brown
   'tom-hodder': '2027-01-30T12:00:00', // #43 Tom Hodder
   'jack-whiteley': '2027-01-30T12:00:00', // #48 Jack Whiteley
-  'jamesey-ennis': '2027-01-30T12:00:00', // #49 Jamesey Ennis
   'catlin-cope': '2027-01-30T12:00:00', // #54 Caitlin Cope
   'will-burgess': '2027-01-30T12:00:00', // #60 Will Burgess
   'chris-ward': '2027-01-30T12:00:00', // #63 Chris ward
